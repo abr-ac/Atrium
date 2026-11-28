@@ -36,20 +36,20 @@ importers:
   .:
     dependencies:
       '@abraca/convert':
-        specifier: ^2.102.0
-        version: 2.102.0(yjs@13.6.30)
+        specifier: ^2.103.0
+        version: 2.103.0(yjs@13.6.30)
       '@abraca/dabra':
-        specifier: ^2.102.0
-        version: 2.102.0(y-protocols@1.0.7(yjs@13.6.30))(yjs@13.6.30)
+        specifier: ^2.103.0
+        version: 2.103.0(y-protocols@1.0.7(yjs@13.6.30))(yjs@13.6.30)
       '@abraca/nuxt':
         specifier: ^2.102.0
-        version: 2.102.0(4b7152938e1ff5540e377c2409ea4885)
+        version: 2.102.0(97f2d1a9342b59c4116eee40c8325fbe)
       '@abraca/plugin':
-        specifier: ^2.102.0
-        version: 2.102.0
+        specifier: ^2.103.0
+        version: 2.103.0
       '@abraca/schema':
-        specifier: ^2.102.0
-        version: 2.102.0(yjs@13.6.30)(zod@4.4.3)
+        specifier: ^2.103.0
+        version: 2.103.0(yjs@13.6.30)(zod@4.4.3)
       '@codemirror/autocomplete':
         specifier: ^6.18.0
         version: 6.20.2
@@ -180,8 +180,8 @@ importers:
 
 packages:
 
-  '@abraca/convert@2.102.0':
-    resolution: {integrity: sha512-SgKYWLtcS01tnNawthNNyoD2elADpZs39mZBTwuvUR3zLGz0ZesBQFcrdsfgn9hkjhmhk+MXZuheqtMB8AXAeQ==}
+  '@abraca/convert@2.103.0':
+    resolution: {integrity: sha512-u9oqNaupOQkhSVHKwAw2yRMcxzi7Uq8ygnqQcLyblYKZBsCfLQY/OdI2Lnxu/5r3lTH/si6WImhZvL8XCBJDaA==}
     peerDependencies:
       '@tauri-apps/plugin-fs': '*'
       yjs: 13.6.30
@@ -189,8 +189,8 @@ packages:
       '@tauri-apps/plugin-fs':
         optional: true
 
-  '@abraca/dabra@2.102.0':
-    resolution: {integrity: sha512-ZffRASnwsT3k+BgUsxFvDRsFQ+rEklvbp/QlwzQibx+x4JggKuUoz4rjit4wZFgJTIIVhRfEDNzhDf6hzKp24g==}
+  '@abraca/dabra@2.103.0':
+    resolution: {integrity: sha512-rqB1KQAId6wd2cr9wVKJQflTpW5CYbaU+lymKJZh0A47mlGl4X+wKfxlM0LMgLW8Pf5juD1vZJ3GPGUt517PMA==}
     peerDependencies:
       y-protocols: 1.0.7
       yjs: 13.6.30
@@ -309,11 +309,11 @@ packages:
       y-codemirror.next:
         optional: true
 
-  '@abraca/plugin@2.102.0':
-    resolution: {integrity: sha512-yP/ddFZrBisMupJulRAvsOF8BENinLP1JS2K9C2tQbI6QjeSdJgVYFFkm1U4oKYKPac2Y9YFiL3lnOt1Z+sQ3g==}
+  '@abraca/plugin@2.103.0':
+    resolution: {integrity: sha512-1ROUNhhSSgxhjxs1Rp1uq5T53rWTwqygnu+D2dbQsrJYbzuObUIVZ6qibRr4F22FS4APfeRVG96HpOF4D06leQ==}
 
-  '@abraca/schema@2.102.0':
-    resolution: {integrity: sha512-ps7XJds7uDaRb3T5XWSbac5UJYjbzSD4YULcwx6G12zuKByqhmNRADWgh6QEdmTlFlctYx8aneKdr/LxzMmi9w==}
+  '@abraca/schema@2.103.0':
+    resolution: {integrity: sha512-R2GGstJbabrOQsutb3Q/1ogfIlaXB9iv8h8x7y4MSnv34kuRtTkZzpHR9t6b3NPsAiE7kyM7WSIPX0ceLLC2zA==}
     peerDependencies:
       yjs: 13.6.30
       zod: ^4.0.0
@@ -3444,6 +3444,11 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
+  lib0@0.2.120:
+    resolution: {integrity: sha512-/a2eRImR8sZbmMVKe2we1/KukDQkuPyPf8yol6epvCu2PH6hurjcRI3mdGFFAi0uGoRJGyns99JquZgxwW1tQg==}
+    engines: {node: '>=16'}
+    hasBin: true
+
   lightningcss-android-arm64@1.32.0:
     resolution: {integrity: sha512-YK7/ClTt4kAK0vo6w3X+Pnm0D2cf2vPHbhOXdoNti1Ga0al1P4TBZhwjATvjNwLEBCnKvjJc2jQgHXH0NEwlAg==}
     engines: {node: '>= 12.0.0'}
@@ -4915,11 +4920,11 @@ packages:
 
 snapshots:
 
-  '@abraca/convert@2.102.0(yjs@13.6.30)':
+  '@abraca/convert@2.103.0(yjs@13.6.30)':
     dependencies:
       yjs: 13.6.30
 
-  '@abraca/dabra@2.102.0(y-protocols@1.0.7(yjs@13.6.30))(yjs@13.6.30)':
+  '@abraca/dabra@2.103.0(y-protocols@1.0.7(yjs@13.6.30))(yjs@13.6.30)':
     dependencies:
       '@lifeomic/attempt': 3.1.0
       '@noble/curves': 2.2.0
@@ -4934,11 +4939,11 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@abraca/nuxt@2.102.0(4b7152938e1ff5540e377c2409ea4885)':
+  '@abraca/nuxt@2.102.0(97f2d1a9342b59c4116eee40c8325fbe)':
     dependencies:
-      '@abraca/convert': 2.102.0(yjs@13.6.30)
-      '@abraca/dabra': 2.102.0(y-protocols@1.0.7(yjs@13.6.30))(yjs@13.6.30)
-      '@abraca/plugin': 2.102.0
+      '@abraca/convert': 2.103.0(yjs@13.6.30)
+      '@abraca/dabra': 2.103.0(y-protocols@1.0.7(yjs@13.6.30))(yjs@13.6.30)
+      '@abraca/plugin': 2.103.0
       '@noble/ed25519': 3.1.0
       '@noble/hashes': 2.2.0
       '@nuxt/kit': 4.4.6(magicast@0.5.2)
@@ -4974,7 +4979,7 @@ snapshots:
       vue: 3.5.34(typescript@6.0.3)
       yjs: 13.6.30
     optionalDependencies:
-      '@abraca/schema': 2.102.0(yjs@13.6.30)(zod@4.4.3)
+      '@abraca/schema': 2.103.0(yjs@13.6.30)(zod@4.4.3)
       '@codemirror/autocomplete': 6.20.2
       '@codemirror/commands': 6.10.3
       '@codemirror/lang-css': 6.3.1
@@ -4997,9 +5002,9 @@ snapshots:
       - magicast
       - supports-color
 
-  '@abraca/plugin@2.102.0': {}
+  '@abraca/plugin@2.103.0': {}
 
-  '@abraca/schema@2.102.0(yjs@13.6.30)(zod@4.4.3)':
+  '@abraca/schema@2.103.0(yjs@13.6.30)(zod@4.4.3)':
     dependencies:
       yjs: 13.6.30
       zod: 4.4.3
@@ -6994,7 +6999,7 @@ snapshots:
 
   '@tiptap/y-tiptap@3.0.3(prosemirror-model@1.25.7)(prosemirror-state@1.4.4)(prosemirror-view@1.41.8)(y-protocols@1.0.7(yjs@13.6.30))(yjs@13.6.30)':
     dependencies:
-      lib0: 0.2.117
+      lib0: 0.2.120
       prosemirror-model: 1.25.7
       prosemirror-state: 1.4.4
       prosemirror-view: 1.41.8
@@ -8187,6 +8192,10 @@ snapshots:
       readable-stream: 2.3.8
 
   lib0@0.2.117:
+    dependencies:
+      isomorphic.js: 0.2.5
+
+  lib0@0.2.120:
     dependencies:
       isomorphic.js: 0.2.5
 
@@ -9877,7 +9886,7 @@ snapshots:
 
   y-protocols@1.0.7(yjs@13.6.30):
     dependencies:
-      lib0: 0.2.117
+      lib0: 0.2.120
       yjs: 13.6.30
 
   y18n@5.0.8: {}
